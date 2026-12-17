@@ -6,12 +6,13 @@
 #   equal:     number of leading authors with equal contribution (marked with *)
 #   links:     button label -> URL
 
-- title: "Which Preferences to Train On? End-to-End Multi-Objective Alignment with an Adversarial Preference Distribution"
-  authors: [Minjae Lee, Kyunghyun Cho, Sangdon Park]
-  venue: arXiv preprint arXiv:2610.04845
+- title: "Online Conformal Shielding: Safe Adaptation under Coupled Distribution Shifts"
+  authors: [Jaewan Choi, Yoonjae Jung, Minjae Lee, Sangdon Park]
+  equal: 2
+  venue: arXiv preprint arXiv:2612.10763
   links:
-    arXiv: https://arxiv.org/abs/2610.04845
-    
+    arXiv: https://arxiv.org/abs/2612.10763
+
 - title: "Online Conformal Abstention Under Adversarial Bandit Feedback"
   authors: [Minjae Lee, Yoonjae Jung, Sangdon Park]
   equal: 2

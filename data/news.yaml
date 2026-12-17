@@ -1,11 +1,15 @@
 # Home page news, newest first. `text` is markdown.
 
+- date: Dec. 2026
+  text: '*"Which Preferences to Train On? End-to-End Multi-Objective Alignment with an Adversarial Preference Distribution"* is accepted to **ICLR 2027**.'
+- date: Dec. 2026
+  text: 'Preprint *"Online Conformal Shielding: Safe Adaptation under Coupled Distribution Shifts"* is on [arXiv](https://arxiv.org/abs/2612.10763).'
 - date: Oct. 2026
   text: Preprint *"Which Preferences to Train On? End-to-End Multi-Objective Alignment with an Adversarial Preference Distribution"* is on [arXiv](https://arxiv.org/abs/2610.04845).
 - date: Sep. 2026
   text: '*"Online Conformal Abstention Under Adversarial Bandit Feedback"* is accepted to **NeurIPS 2026**.'
 - date: Sep. 2026
-  text: Visiting New York University until Nov. 2026.
+  text: Visiting New York University (Sep.–Nov. 2026).
 - date: Aug. 2025
   text: 🏆 Team Atlanta won the [DARPA AI Cyber Challenge (AIxCC)](https://aicyberchallenge.com/) ($4M first prize). I was lucky to join the team during the final round.
 - date: Jul. 2025

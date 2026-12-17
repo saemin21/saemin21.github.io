@@ -1,0 +1,15 @@
+# Publications from 2027, in display order. The year comes from the file name.
+#   venue:     printed as-is, followed by the year
+#   tag:       venue badge (e.g. NeurIPS) — omit for preprints
+#   awards:    shown with a trophy
+#   workshops: other venues where the paper also appeared
+#   equal:     number of leading authors with equal contribution (marked with *)
+#   links:     button label -> URL
+
+- title: "Which Preferences to Train On? End-to-End Multi-Objective Alignment with an Adversarial Preference Distribution"
+  authors: [Minjae Lee, Kyunghyun Cho, Sangdon Park]
+  venue: The Fifteenth International Conference on Learning Representations
+  tag: ICLR
+  links:
+    arXiv: https://arxiv.org/abs/2610.04845
+    OpenReview: https://openreview.net/forum?id=sEQg5ZmRL4
